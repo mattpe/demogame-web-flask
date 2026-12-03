@@ -1,0 +1,213 @@
+:root {
+  --tile-size: 128px;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #2b2d33;
+  color: #eee;
+}
+
+main {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+/* Score and restart button above the map */
+#status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: calc(var(--tile-size) * 3);
+  margin: 0 auto 0.75rem;
+}
+
+#score {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+#restart {
+  padding: 0.4rem 0.8rem;
+  border: 0;
+  border-radius: 6px;
+  background: #4a4d57;
+  color: #fff;
+  cursor: pointer;
+}
+
+#restart:hover {
+  background: #5d616d;
+}
+
+/* Map: 3x3 grid of tiles, player is positioned on top of it */
+#map {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(3, var(--tile-size));
+  grid-template-rows: repeat(3, var(--tile-size));
+  width: calc(var(--tile-size) * 3);
+  margin: 0 auto;
+  border: 4px solid #111;
+  border-radius: 6px;
+}
+
+.tile {
+  background-size: cover;
+  image-rendering: pixelated;
+}
+
+.tile.grass {
+  background-image: url('../img/grass.svg');
+}
+.tile.forest {
+  background-image: url('../img/forest.svg');
+}
+.tile.mountain {
+  background-image: url('../img/mountain.svg');
+}
+.tile.water {
+  background-image: url('../img/water.svg');
+}
+.tile.sand {
+  background-image: url('../img/sand.svg');
+}
+.tile.path {
+  background-image: url('../img/path.svg');
+}
+.tile.village {
+  background-image: url('../img/village.svg');
+}
+
+#player {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: var(--tile-size);
+  height: var(--tile-size);
+  background: url('../img/player.svg') center / 75% no-repeat;
+  transition: transform 0.15s ease-out;
+  pointer-events: none;
+}
+
+#message {
+  min-height: 3em;
+  margin: 1rem 0;
+}
+
+#controls {
+  display: grid;
+  grid-template-columns: repeat(3, 56px);
+  grid-template-areas:
+    '.    up   .'
+    'left down right';
+  gap: 6px;
+  justify-content: center;
+}
+
+#controls button {
+  height: 56px;
+  font-size: 1.5rem;
+  border: 0;
+  border-radius: 6px;
+  background: #4a4d57;
+  color: #fff;
+  cursor: pointer;
+}
+
+#controls button:hover {
+  background: #5d616d;
+}
+#controls button:active {
+  background: #6f7482;
+}
+
+#controls [data-dir='up'] {
+  grid-area: up;
+}
+#controls [data-dir='left'] {
+  grid-area: left;
+}
+#controls [data-dir='down'] {
+  grid-area: down;
+}
+#controls [data-dir='right'] {
+  grid-area: right;
+}
+
+.hint {
+  font-size: 0.85rem;
+  color: #999;
+}
+
+/* Question dialog */
+#question-dialog {
+  width: min(420px, 90vw);
+  padding: 1.5rem;
+  border: 0;
+  border-radius: 8px;
+  background: #3a3d46;
+  color: #eee;
+  text-align: center;
+}
+
+#question-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+#question-tile {
+  margin: 0;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9cc9f5;
+}
+
+#question-text {
+  margin: 0.5rem 0 1rem;
+  font-size: 1.15rem;
+}
+
+#question-options {
+  display: grid;
+  gap: 8px;
+}
+
+#question-options button,
+#question-close {
+  padding: 0.7rem 1rem;
+  font-size: 1rem;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background: #4a4d57;
+  color: #fff;
+  cursor: pointer;
+}
+
+#question-options button:hover:enabled,
+#question-close:hover {
+  background: #5d616d;
+}
+
+#question-options button:disabled {
+  cursor: default;
+}
+
+#question-options button.correct {
+  background: #2f7a35;
+  border-color: #7cc65b;
+}
+
+#question-options button.wrong {
+  background: #a33a30;
+  border-color: #d6372b;
+}
+
+#question-result {
+  min-height: 1.5em;
+  margin: 1rem 0 0.5rem;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demo Game</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <h1>Demo Game</h1>
+
+    <div id="status-bar">
+      <p id="score">Score: <span id="score-value">0</span></p>
+      <button id="restart">Restart game</button>
+    </div>
+
+    <div id="map" aria-label="Game map"></div>
+
+    <p id="message" aria-live="polite"></p>
+
+    <div id="controls" aria-label="Movement controls">
+      <button data-dir="up" aria-label="Move up">&uarr;</button>
+      <button data-dir="left" aria-label="Move left">&larr;</button>
+      <button data-dir="down" aria-label="Move down">&darr;</button>
+      <button data-dir="right" aria-label="Move right">&rarr;</button>
+    </div>
+    <p class="hint">Use arrow keys, WASD or the buttons.</p>
+  </main>
+
+  <!-- Question dialog, opened by js/main.js when the player enters a new tile -->
+  <dialog id="question-dialog" aria-labelledby="question-text">
+    <p id="question-tile"></p>
+    <h2 id="question-text"></h2>
+    <div id="question-options"></div>
+    <p id="question-result" aria-live="polite"></p>
+    <button id="question-close" hidden>Continue</button>
+  </dialog>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,121 @@
+{
+  "grass": [
+    {
+      "question": "Which animals benefit most from meadows full of wildflowers?",
+      "options": ["Pollinators such as bees and butterflies", "Deep-sea fish", "Polar bears", "Camels"],
+      "answer": 0
+    },
+    {
+      "question": "How can healthy grasslands help the climate?",
+      "options": ["They release stored oil", "They store carbon in their roots and soil", "They create smog", "They block all rainfall"],
+      "answer": 1
+    },
+    {
+      "question": "What can overgrazing do to grassland?",
+      "options": ["Make the soil richer", "Increase the number of plant species", "Damage the soil and lead to erosion", "Lower the air temperature"],
+      "answer": 2
+    }
+  ],
+  "forest": [
+    {
+      "question": "How do forests help to slow down climate change?",
+      "options": ["They produce large amounts of methane", "They make oceans more acidic", "They reflect sunlight back to space", "They absorb carbon dioxide and store it as carbon"],
+      "answer": 3
+    },
+    {
+      "question": "Which practice is part of sustainable forestry?",
+      "options": ["Cutting down trees without replacing them", "Replanting trees to replace those that were harvested", "Burning forest to make space for fields", "Harvesting only the youngest saplings"],
+      "answer": 1
+    },
+    {
+      "question": "Which label on paper or wood products shows the wood comes from a responsibly managed forest?",
+      "options": ["CE mark", "Energy Star", "FSC", "Fairtrade"],
+      "answer": 2
+    }
+  ],
+  "mountain": [
+    {
+      "question": "What happens to mountain glaciers as global temperatures rise?",
+      "options": ["They melt and retreat", "They grow larger", "They turn into forests", "They stay exactly the same"],
+      "answer": 0
+    },
+    {
+      "question": "Why are mountain plants and animals especially vulnerable to climate change?",
+      "options": ["Mountains are always warmer than valleys", "They can move to the sea instead", "They can only move upslope until there is no higher habitat left", "They do not need water"],
+      "answer": 2
+    },
+    {
+      "question": "What is a 'leave no trace' way to enjoy the mountains?",
+      "options": ["Take shortcuts across fragile vegetation", "Carry your rubbish out and stay on marked trails", "Build a campfire wherever you like", "Pick flowers as souvenirs"],
+      "answer": 1
+    }
+  ],
+  "water": [
+    {
+      "question": "Roughly how much of all the water on Earth is fresh water?",
+      "options": ["About 75%", "About 50%", "About 25%", "About 3%"],
+      "answer": 3
+    },
+    {
+      "question": "Which UN Sustainable Development Goal is about clean water and sanitation?",
+      "options": ["Goal 2", "Goal 6", "Goal 13", "Goal 14"],
+      "answer": 1
+    },
+    {
+      "question": "What is eutrophication?",
+      "options": ["Excess nutrients, for example from fertilizers, causing algae blooms that use up the oxygen in water", "The freezing of lakes in winter", "The process of making seawater drinkable", "The natural filtering of water through sand"],
+      "answer": 0
+    }
+  ],
+  "sand": [
+    {
+      "question": "Why is large-scale sand mining a concern?",
+      "options": ["It makes beaches grow faster", "It erodes beaches and riverbeds and harms ecosystems", "It cleans the water", "It has no environmental effect"],
+      "answer": 1
+    },
+    {
+      "question": "How does rising sea level and stronger storms affect sandy coasts?",
+      "options": ["It pushes new sand onto every beach", "It makes beaches wider everywhere", "It increases coastal erosion", "It has no effect"],
+      "answer": 2
+    },
+    {
+      "question": "What are microplastics, often found in beach sand?",
+      "options": ["Plastic pieces smaller than 5 millimetres", "Tiny grains of natural quartz", "Plastic bags larger than 1 metre", "Dissolved sea salt"],
+      "answer": 0
+    }
+  ],
+  "path": [
+    {
+      "question": "Which way of travelling produces the least carbon dioxide per kilometre?",
+      "options": ["Car driven alone", "Short-haul flight", "Walking or cycling", "Motorbike"],
+      "answer": 2
+    },
+    {
+      "question": "Why is public transport usually more sustainable than driving alone?",
+      "options": ["It carries many people per vehicle, so emissions per passenger are lower", "It never uses any energy", "It always runs on free electricity", "It makes roads wider"],
+      "answer": 0
+    },
+    {
+      "question": "What is the main advantage of an electric car for the environment?",
+      "options": ["It burns less wood", "It uses no energy at all", "It has no tailpipe emissions and is cleaner still with renewable electricity", "It is always cheaper to build"],
+      "answer": 2
+    }
+  ],
+  "village": [
+    {
+      "question": "Which of these is a renewable energy source?",
+      "options": ["Coal", "Natural gas", "Oil", "Solar power"],
+      "answer": 3
+    },
+    {
+      "question": "In the waste hierarchy, which step comes first and is the most effective?",
+      "options": ["Reduce: avoid creating waste in the first place", "Recycle", "Incinerate", "Dispose in a landfill"],
+      "answer": 0
+    },
+    {
+      "question": "What does a circular economy aim to do?",
+      "options": ["Make products that break quickly", "Keep materials in use through reuse, repair and recycling", "Bury as much waste as possible", "Use each resource only once"],
+      "answer": 1
+    }
+  ]
+}
